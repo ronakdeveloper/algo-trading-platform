@@ -1,0 +1,121 @@
+{
+  "title": "Cash Stocks near 52 week high",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": true
+  },
+  "display_type": "table",
+  "description": null,
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in futures segment:",
+    "items": [
+      {
+        "enabled": true,
+        "rule": "Daily Close Greater than Number 100"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily Volume Greater than Number 1300000"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily % Change Less than Number 17"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily % Change Greater than Number 2"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily Close Greater than equal to Daily Max (250, Daily High ) * Number 0.90"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "Daily Close - Daily Max (252, Daily High ) / Daily Max (252, Daily High ) AS % HIGH"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Close AS LTP"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Volume AS VOLUME"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Close - 1 day ago Close / 1 day ago Close * Number 100 AS % CHANGE"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "Volume",
+    "direction": "Descending",
+    "maximum_symbols_or_groups": 50,
+    "data_per_symbol_or_group": 1,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "daily",
+    "shown_candle": "15 Dec, 3:29pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": 4,
+    "table_columns": [
+      "Symbol",
+      "% high",
+      "Ltp",
+      "Volume",
+      "% change"
+    ],
+    "visible_table_rows": [
+      [
+        "BIOCON",
+        "-0.06",
+        "421",
+        "8299508",
+        "2.43"
+      ],
+      [
+        "KALYANKJIL",
+        "-0.03",
+        "706.5",
+        "6649044",
+        "2.54"
+      ],
+      [
+        "SUNPHARMA",
+        "-0",
+        "2042.6",
+        "3651079",
+        "2.59"
+      ],
+      [
+        "LT",
+        "-0.04",
+        "4261",
+        "3160167",
+        "2.05"
+      ]
+    ]
+  },
+  "audit_notes": [
+    "Title says cash but the actual universe is futures.",
+    "Signal uses 250 daily bars while display % HIGH uses 252.",
+    "% HIGH column raw expression has no multiplication by 100; visible values are small negative ratios."
+  ]
+}

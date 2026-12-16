@@ -1,0 +1,134 @@
+{
+  "title": "Top loosers %",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": true
+  },
+  "display_type": "table",
+  "description": "Bar chart showing top gainers in terms of % change",
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in futures segment:",
+    "items": [
+      {
+        "enabled": true,
+        "rule": "Daily Close Greater than Number 100"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily Close Less than 1 day ago Close"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily Volume Greater than Number 1500000"
+      },
+      {
+        "enabled": true,
+        "rule": "Daily % Change Less than Number -2"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "Daily Close - 1 day ago Close / 1 day ago Close * Number 100 AS % CHG"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Close AS LTP"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Volume / 1 day ago Sma ( Daily Volume ,20) AS V FAC"
+    },
+    {
+      "enabled": false,
+      "expression": "Sector AS SECTOR"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Volume AS VOLUME"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "% chg",
+    "direction": "Ascending",
+    "maximum_symbols_or_groups": 6,
+    "data_per_symbol_or_group": 1,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "daily",
+    "shown_candle": "15 Dec, 3:29pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": 6,
+    "table_columns": [
+      "Symbol",
+      "% chg",
+      "Ltp",
+      "V fac",
+      "Volume"
+    ],
+    "visible_table_rows": [
+      [
+        "GAIL",
+        "-7.08",
+        "186.65",
+        "2.27",
+        "27378888"
+      ],
+      [
+        "PATANJALI",
+        "-6.91",
+        "329.5",
+        "7.19",
+        "31254250"
+      ],
+      [
+        "PETRONET",
+        "-4.9",
+        "330.9",
+        "1.57",
+        "4564296"
+      ],
+      [
+        "MCX",
+        "-3.97",
+        "3963",
+        "1.2",
+        "2786657"
+      ],
+      [
+        "UPL",
+        "-3",
+        "514.45",
+        "0.71",
+        "1832664"
+      ],
+      [
+        "INDUSINDBK",
+        "-2.26",
+        "963.7",
+        "0.81",
+        "2954359"
+      ]
+    ]
+  },
+  "audit_notes": [
+    "Description says bar chart showing gainers but the actual widget is a table of decliners.",
+    "SECTOR display column disabled."
+  ]
+}

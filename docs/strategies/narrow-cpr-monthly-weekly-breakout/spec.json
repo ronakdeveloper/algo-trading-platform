@@ -1,0 +1,643 @@
+{
+  "title": "Intraday - Narrow CPR and Monthly or Weekly Breakout -KS",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": true
+  },
+  "display_type": "table",
+  "description": "First Filters stocks with Narrow CPR Then check for Monthly or weekly breakouts or checks for 52 weeks high with volume.",
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in futures segment:",
+    "items": [
+      {
+        "enabled": true,
+        "heading": "Stock passes all of the below filters in futures segment:",
+        "items": [
+          {
+            "enabled": true,
+            "rule": "Bracket ( Bracket ( Daily High + Daily Low ) / Number 2 ) Less than Bracket ( Bracket ( Bracket ( Daily High + Daily Low + Daily Close ) / Number 3 ) - Bracket ( Bracket ( Bracket ( Daily High + Daily Low + Daily Close ) / Number 3 ) * Number .003 ) )"
+          }
+        ]
+      },
+      {
+        "enabled": true,
+        "heading": "Stock passes any 1 of the below filters in futures segment:",
+        "items": [
+          {
+            "enabled": true,
+            "heading": "Stock passes all of the below filters in futures segment:",
+            "items": [
+              {
+                "enabled": false,
+                "rule": "Daily Sma (volume,20) * Daily Open Greater than equal to Number 100000000"
+              },
+              {
+                "enabled": true,
+                "rule": "Monthly Close Greater than equal to 1 month ago High"
+              }
+            ]
+          },
+          {
+            "enabled": true,
+            "heading": "Stock passes all of the below filters in futures segment:",
+            "items": [
+              {
+                "enabled": true,
+                "rule": "Weekly Close Greater than 1 week ago Max (20, Weekly Close )"
+              },
+              {
+                "enabled": true,
+                "rule": "Daily Close Greater than Daily Sma (close,200)"
+              }
+            ]
+          },
+          {
+            "enabled": true,
+            "heading": "Stock passes all of the below filters in futures segment:",
+            "items": [
+              {
+                "enabled": true,
+                "rule": "Daily Sma (volume,7) Greater than Number 100000"
+              },
+              {
+                "enabled": true,
+                "rule": "Daily Close Greater than equal to Number 100"
+              },
+              {
+                "enabled": true,
+                "heading": "Stock passes any 1 of the below filters in futures segment:",
+                "items": [
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,11)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,12)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,13)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,14)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,15)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,16)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,17)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,18)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,19)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,30)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,31)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,32)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,33)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,34)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,20)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,21)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,22)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,23)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,24)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,25)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,26)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,27)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,28)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,29)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,30)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,31)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,32)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,33)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,34)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Close Crossed above Daily Sma (close,35)"
+                  }
+                ]
+              },
+              {
+                "enabled": true,
+                "rule": "Daily Low Greater than 1 day ago Low"
+              },
+              {
+                "enabled": true,
+                "rule": "Daily Close Greater than Daily Low"
+              },
+              {
+                "enabled": true,
+                "rule": "Daily Close Greater than Daily Open"
+              },
+              {
+                "enabled": true,
+                "heading": "Stock passes any 1 of the below filters in futures segment:",
+                "items": [
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 11"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 12"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 13"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 14"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 15"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 16"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 17"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 18"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 19"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 20"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 21"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 22"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 23"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 24"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 25"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 26"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 27"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 28"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 29"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 30"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 31"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 32"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 33"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 34"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 35"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 36"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 37"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 38"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 39"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 40"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 41"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 42"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 43"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 44"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 45"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 46"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 47"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 48"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 49"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 50"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 51"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 52"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 53"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 54"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Rsi (14) Crossed above Number 55"
+                  }
+                ]
+              },
+              {
+                "enabled": true,
+                "heading": "Stock passes any 1 of the below filters in futures segment:",
+                "items": [
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,5)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,6)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,7)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,8)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,9)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,10)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,11)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,12)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,13)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,14)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,15)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,16)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,17)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,18)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,19)"
+                  },
+                  {
+                    "enabled": true,
+                    "rule": "Daily Volume Greater than equal to Daily Sma (volume,20)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "Daily Close - 1 day ago Close / 1 day ago Close * Number 100 AS % CHANGE"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Close AS PRICE"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Volume AS VOLUME"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "% Change",
+    "direction": "Descending",
+    "maximum_symbols_or_groups": 50,
+    "data_per_symbol_or_group": 5,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "daily, weekly, monthly",
+    "shown_candle": "15 Dec, 3:29pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": 20,
+    "table_columns": [
+      "Symbol",
+      "% change",
+      "Price",
+      "Volume"
+    ],
+    "visible_table_rows": [
+      [
+        "SWIGGY",
+        "5.78",
+        "216.02",
+        "138502846"
+      ],
+      [
+        "JUBLFOOD",
+        "4.82",
+        "429.3",
+        "6494098"
+      ],
+      [
+        "PGEL",
+        "4.4",
+        "570",
+        "2544833"
+      ],
+      [
+        "GLENMARK",
+        "4.37",
+        "3083.1",
+        "1234435"
+      ],
+      [
+        "MPHASIS",
+        "4.33",
+        "2524.8",
+        "3340424"
+      ],
+      [
+        "BHARATFORG",
+        "3.14",
+        "1975",
+        "2212231"
+      ],
+      [
+        "COROMANDEL",
+        "2.93",
+        "2109.5",
+        "629092"
+      ],
+      [
+        "SUNPHARMA",
+        "2.59",
+        "2042.6",
+        "3651079"
+      ],
+      [
+        "KALYANKJIL",
+        "2.54",
+        "706.5",
+        "6649044"
+      ],
+      [
+        "NAUKRI",
+        "2.52",
+        "1300",
+        "1118467"
+      ],
+      [
+        "UNOMINDA",
+        "2.41",
+        "1451.6",
+        "910092"
+      ],
+      [
+        "LT",
+        "2.05",
+        "4261",
+        "3160167"
+      ],
+      [
+        "NYKAA",
+        "1.87",
+        "376.8",
+        "2300297"
+      ],
+      [
+        "LAURUSLABS",
+        "1.86",
+        "2826.5",
+        "1858579"
+      ],
+      [
+        "CUMMINSIND",
+        "1.7",
+        "4313",
+        "413595"
+      ],
+      [
+        "COLPAL",
+        "1.54",
+        "1716.1",
+        "765015"
+      ],
+      [
+        "ATHERENERG",
+        "1.53",
+        "2061",
+        "991626"
+      ],
+      [
+        "DLF",
+        "1.31",
+        "810.25",
+        "1448788"
+      ],
+      [
+        "BEL",
+        "0.59",
+        "426.9",
+        "6653859"
+      ],
+      [
+        "HAL",
+        "0.35",
+        "5509.5",
+        "732075"
+      ]
+    ]
+  },
+  "audit_notes": [
+    "The actual query has 100 enabled and one disabled filter occurrences.",
+    "The CPR condition is one-sided, not a conventional absolute CPR width criterion.",
+    "No enabled 52-week-high filter is present in this widget, despite description.",
+    "Monthly branch contains a disabled liquidity condition.",
+    "The title says intraday, but all signal filters are daily, weekly or monthly; evaluate partial bars at time of scan for intraday parity.",
+    "Moving-average crossover OR group has duplicate SMA periods 30–34."
+  ]
+}

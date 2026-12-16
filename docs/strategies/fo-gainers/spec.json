@@ -1,0 +1,52 @@
+{
+  "title": "F&O Gainers",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": null
+  },
+  "display_type": "chart",
+  "description": null,
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in futures segment:",
+    "items": []
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "[ 0 ] 5 minute Close - 1 day ago Close / 1 day ago Close * Number 100 AS CHANGEINPERCENTAGE"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "changeinpercentage",
+    "direction": "Descending",
+    "maximum_symbols_or_groups": 10,
+    "data_per_symbol_or_group": 90,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "5-minute and daily",
+    "shown_candle": "15 Dec, 3:25pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": null,
+    "table_columns": null,
+    "visible_table_rows": null
+  },
+  "audit_notes": [
+    "No explicit positive-return filter; the name reflects ranking, not a sign restriction.",
+    "Uses developing intraday return relative to the previous daily close."
+  ]
+}

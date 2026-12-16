@@ -1,0 +1,115 @@
+{
+  "title": "Avg sector change minus",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": true
+  },
+  "display_type": "table",
+  "description": null,
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in broad indices segment:",
+    "items": [
+      {
+        "enabled": true,
+        "rule": "Daily Close Greater than Number 0"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "Daily Close - 1 day ago Close / 1 day ago Close * Number 100 AS % CHANGE"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Close AS LTP"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "% Change",
+    "direction": "Ascending",
+    "maximum_symbols_or_groups": 10,
+    "data_per_symbol_or_group": 1,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "daily",
+    "shown_candle": "15 Dec, 3:29pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": 10,
+    "table_columns": [
+      "Symbol",
+      "% change",
+      "Ltp"
+    ],
+    "visible_table_rows": [
+      [
+        "INDIAVIX",
+        "-4.81",
+        "14.25"
+      ],
+      [
+        "NIFTYOILANDGAS",
+        "-1.26",
+        "11077.3"
+      ],
+      [
+        "NIFTYMEDIA",
+        "-1.17",
+        "1633.35"
+      ],
+      [
+        "CNXENERGY",
+        "-0.84",
+        "36348.45"
+      ],
+      [
+        "CNXREALTY",
+        "-0.63",
+        "954.3"
+      ],
+      [
+        "NIFTYPVTBANK",
+        "-0.56",
+        "31861.75"
+      ],
+      [
+        "BANKNIFTY",
+        "-0.48",
+        "64081.75"
+      ],
+      [
+        "NIFTYFMCG",
+        "-0.46",
+        "48576.3"
+      ],
+      [
+        "NIFTYFINSERVICE",
+        "-0.41",
+        "28859.9"
+      ],
+      [
+        "NIFTYCOMMODITIES",
+        "-0.35",
+        "9212.65"
+      ]
+    ]
+  },
+  "audit_notes": [
+    "Ranks broad indices, not an explicit average over stocks in each sector. No negative % change filter; differs from the positive counterpart only by sorting direction."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Avg sector change",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": true
+  },
+  "display_type": "table",
+  "description": null,
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in broad indices segment:",
+    "items": [
+      {
+        "enabled": true,
+        "rule": "Daily Close Greater than Number 0"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "Daily Close - 1 day ago Close / 1 day ago Close * Number 100 AS % CHANGE"
+    },
+    {
+      "enabled": true,
+      "expression": "Daily Close AS LTP"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "% Change",
+    "direction": "Descending",
+    "maximum_symbols_or_groups": 10,
+    "data_per_symbol_or_group": 1,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "daily",
+    "shown_candle": "15 Dec, 3:29pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": 10,
+    "table_columns": [
+      "Symbol",
+      "% change",
+      "Ltp"
+    ],
+    "visible_table_rows": [
+      [
+        "CNXPHARMA",
+        "1.22",
+        "30997.65"
+      ],
+      [
+        "NIFTYHEALTHCARE",
+        "1.01",
+        "18855.8"
+      ],
+      [
+        "NIFTYAUTO",
+        "0.81",
+        "28906.65"
+      ],
+      [
+        "NIFTYINDDEFENCE",
+        "0.47",
+        "9798"
+      ],
+      [
+        "NIFTYCONSUMPTION",
+        "0.28",
+        "12434.45"
+      ],
+      [
+        "NIFTYMIDSELECT",
+        "0.16",
+        "14502.6"
+      ],
+      [
+        "CNXINFRA",
+        "0.05",
+        "9372.35"
+      ],
+      [
+        "NIFTYMIDCAP50",
+        "0.04",
+        "18020.9"
+      ],
+      [
+        "NIFTYSMALLCAP50",
+        "0.02",
+        "10126.1"
+      ],
+      [
+        "NIFTYMIDCAP150",
+        "0.01",
+        "22826.25"
+      ]
+    ]
+  },
+  "audit_notes": [
+    "Ranks broad indices, not an explicit average over stocks in each sector. No positive % change filter."
+  ]
+}

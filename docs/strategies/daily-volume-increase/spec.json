@@ -1,0 +1,56 @@
+{
+  "title": "Daily Volume increase in %",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": null
+  },
+  "display_type": "chart",
+  "description": null,
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in futures segment:",
+    "items": [
+      {
+        "enabled": true,
+        "rule": "Daily Volume Greater than Number 10000"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "Daily Volume - 1 day ago Sma ( Daily Volume ,20) / 1 day ago Sma ( Daily Volume ,20) * Number 100 AS COLUMN1"
+    }
+  ],
+  "group_sort": {
+    "group_column": "Symbol",
+    "sort_column": "Column1",
+    "direction": "Descending",
+    "maximum_symbols_or_groups": 50,
+    "data_per_symbol_or_group": 1,
+    "automatic_additional_y_axis": true,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": false
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "daily",
+    "shown_candle": "15 Dec, 3:29pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": null,
+    "table_columns": null,
+    "visible_table_rows": null
+  },
+  "audit_notes": [
+    "The daily volume increase references the prior session 20-day volume SMA, not merely yesterday’s volume."
+  ]
+}

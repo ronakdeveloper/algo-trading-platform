@@ -1,0 +1,57 @@
+{
+  "title": "Futures Advancing V Declining",
+  "copies": 2,
+  "both_copies_verified_identical": {
+    "filters": true,
+    "columns": true,
+    "group_sort": true,
+    "additional_settings": true,
+    "description": true,
+    "visible_table_rows": null
+  },
+  "display_type": "chart",
+  "description": null,
+  "filter_tree": {
+    "enabled": true,
+    "heading": "Stock passes all of the below filters in futures segment:",
+    "items": []
+  },
+  "columns": [
+    {
+      "enabled": true,
+      "expression": "GroupCount ({ cash } [ 0 ] 5 minute Close Greater than 1 day ago Close ) AS ADVANCING"
+    },
+    {
+      "enabled": true,
+      "expression": "GroupCount ({ cash } [ 0 ] 5 minute Close Less than 1 day ago Close ) AS DECLINING"
+    }
+  ],
+  "group_sort": {
+    "group_column": null,
+    "sort_column": "Advancing",
+    "direction": "Descending",
+    "maximum_symbols_or_groups": 50,
+    "data_per_symbol_or_group": 1,
+    "automatic_additional_y_axis": false,
+    "y_axis_multiplier": 50,
+    "transpose_columns_to_rows": false,
+    "save_results_to_watchlist": null
+  },
+  "additional_filter_settings": {
+    "ETFs_enabled": true,
+    "indices": "All"
+  },
+  "dashboard_reference": {
+    "indicator_timeframes": "5-minute and daily",
+    "shown_candle": "15 Dec, 3:25pm",
+    "shown_at": "3:30pm",
+    "shown_result_count": null,
+    "table_columns": null,
+    "visible_table_rows": null
+  },
+  "audit_notes": [
+    "Outer universe is futures, but both GroupCount expressions specify { cash }. The exact intersection/scope needs a parity test.",
+    "Equal prices satisfy neither count. No standalone buy/sell trigger.",
+    "No group column configured, and the UI did not present a save-to-watchlist setting for this aggregate configuration."
+  ]
+}
